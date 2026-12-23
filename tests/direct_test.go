@@ -3,7 +3,7 @@ package tests
 import (
 	"testing"
 
-	chatroom "github.com/veltylabs/chat_room"
+	chatroom "webtyp.com/chat_room"
 	"webtyp.com/fmt"
 )
 

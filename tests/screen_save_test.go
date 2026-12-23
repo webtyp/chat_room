@@ -1,7 +1,7 @@
 package tests
 
 import (
-	"github.com/veltylabs/chat_room"
+	"webtyp.com/chat_room"
 	"testing"
 	"webtyp.com/crud"
 	"webtyp.com/model"

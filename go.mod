@@ -1,4 +1,4 @@
-module github.com/veltylabs/chat_room
+module webtyp.com/chat_room
 
 go 1.27.4
 

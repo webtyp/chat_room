@@ -1,9 +1,9 @@
 package seed
 
 import (
-	chatroom "github.com/veltylabs/chat_room"
-	"github.com/veltylabs/chat_room/migrate"
-	"github.com/veltylabs/chat_room/ui"
+	chatroom "webtyp.com/chat_room"
+	"webtyp.com/chat_room/migrate"
+	"webtyp.com/chat_room/ui"
 	"webtyp.com/crud"
 	"webtyp.com/ddl"
 	"webtyp.com/fmt"

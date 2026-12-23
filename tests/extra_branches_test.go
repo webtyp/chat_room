@@ -3,8 +3,8 @@ package tests
 import (
 	"testing"
 
-	chatroom "github.com/veltylabs/chat_room"
-	"github.com/veltylabs/chat_room/migrate"
+	chatroom "webtyp.com/chat_room"
+	"webtyp.com/chat_room/migrate"
 	"webtyp.com/fmt"
 	"webtyp.com/model"
 )

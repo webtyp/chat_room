@@ -50,7 +50,7 @@ Proporciona comunicación en tiempo real entre el personal clínico con salas di
 package main
 
 import (
-	chatroom "github.com/veltylabs/chat_room"
+	chatroom "webtyp.com/chat_room"
 	"webtyp.com/fmt"
 	"webtyp.com/orm"
 	"webtyp.com/storage/mem"

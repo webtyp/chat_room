@@ -1,12 +1,13 @@
 package frontend_test
 
 import (
-	"syscall/js"
 	"testing"
 
-	chatroom "github.com/veltylabs/chat_room"
-	"github.com/veltylabs/chat_room/seed"
-	"github.com/veltylabs/chat_room/ui"
+	"webtyp.com/js"
+
+	chatroom "webtyp.com/chat_room"
+	"webtyp.com/chat_room/seed"
+	"webtyp.com/chat_room/ui"
 	"webtyp.com/components/inboxlist"
 	"webtyp.com/crud"
 	"webtyp.com/dom"

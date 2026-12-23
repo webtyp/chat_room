@@ -1,7 +1,7 @@
 package ui
 
 import (
-	chatroom "github.com/veltylabs/chat_room"
+	chatroom "webtyp.com/chat_room"
 	"webtyp.com/components/bubblethread"
 	"webtyp.com/components/inboxlist"
 	"webtyp.com/components/presencelist"
